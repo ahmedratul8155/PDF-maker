@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">PDFLY</string>
+    <string name="tagline">Scan it. Edit it. Own it.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_files">My Files</string>
+    <string name="scan_document">Scan Document</string>
+    <string name="import_gallery">Import Photos</string>
+    <string name="import_pdf">Import PDF</string>
+    <string name="ai_notice_firebase">Live Gemini AI requires Firebase AI Logic. Currently showing local OCR/PDF text + sample AI previews.</string>
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_desc">PDFLY uses your device camera to scan paper documents, receipts, and notes locally on your device.</string>
+    <string name="grant_camera">Enable Camera</string>
+</resources>

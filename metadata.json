@@ -1,0 +1,6 @@
+{
+  "name": "PDFLY",
+  "description": "Scan it. Edit it. Own it. Modern PDF scanner, editor, and AI document studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
